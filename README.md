@@ -15,7 +15,7 @@
   📍 Chennai, Tamil Nadu, India &nbsp;•&nbsp; 🎓 B.E. CSE, Class of 2029
 </p>
 
-<a href="https://codespear.quest"><img src="https://img.shields.io/badge/Website-codespear.quest-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0D1117" alt="Website" /></a>
+
 <a href="https://linkedin.com/in/aasif-ibrahim-135b9b371"><img src="https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&labelColor=0D1117" alt="LinkedIn" /></a>
 
 </div>
@@ -29,7 +29,6 @@ I'm a **Computer Science and Engineering** student who enjoys turning ideas into
 - 🎓 **B.E. Computer Science and Engineering**, Aalim Muhammed Salegh College of Engineering
 - 📅 **Graduation:** 2029
 - 📈 **CGPA:** 8.3
-- 🚀 **Co-Founder** of [CodeSpear](https://codespear.quest)
 - 🧠 **Interests:** Artificial Intelligence, Generative AI and Machine Learning
 - ☁️ **Exploring:** Microsoft Azure and Cloud Computing
 
